@@ -5,9 +5,9 @@ const Logo = () => {
   return (
     <div className="flex items-center gap-2">
       <img 
-        src="/lovable-uploads/f7319f01-8b2b-4166-943b-f2216ec73620.png" 
+        src="/lovable-uploads/97f65574-2599-4f91-8456-0f848d260630.png" 
         alt="Logo" 
-        className="h-8 w-auto"
+        className="h-12 w-auto md:h-16"
       />
     </div>
   );
