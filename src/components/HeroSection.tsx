@@ -37,12 +37,15 @@ const HeroSection = () => {
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6 items-center">
-          <Button className="bg-primary text-primary-foreground hover:bg-primary/80 hover:text-primary-foreground text-base h-12 px-8 transition-all duration-200 min-h-[48px]">
-            Start for free
-          </Button>
-          <Button variant="outline" className="border-border text-foreground hover:bg-accent hover:text-accent-foreground text-base h-12 px-8 transition-all duration-200 min-h-[48px]">
-            Book a demo
-          </Button>
+          <a 
+            href="https://api.whatsapp.com/message/MQUZHCZQ2TL3H1?autoload=1&app_absent=0"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Button className="bg-primary text-primary-foreground hover:bg-primary/80 hover:text-primary-foreground text-base h-12 px-8 transition-all duration-200 min-h-[48px]">
+              Quero minha solução digital
+            </Button>
+          </a>
         </div>
         
         <div className="pt-6 text-sm text-muted-foreground">
