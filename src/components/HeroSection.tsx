@@ -47,10 +47,6 @@ const HeroSection = () => {
             </Button>
           </a>
         </div>
-        
-        <div className="pt-6 text-sm text-muted-foreground">
-          No credit card required • Free 14-day trial
-        </div>
       </div>
       
       {/* Task Manager UI integrated in hero section with glassmorphic effect */}
