@@ -43,7 +43,7 @@ const HeroSection = () => {
             rel="noopener noreferrer"
           >
             <Button className="bg-primary text-primary-foreground hover:bg-primary/80 hover:text-primary-foreground text-base h-12 px-8 transition-all duration-200 min-h-[48px]">
-              Quero minha solução digital
+              Agendar reunião gratuita
             </Button>
           </a>
         </div>
