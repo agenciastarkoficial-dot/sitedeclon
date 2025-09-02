@@ -29,7 +29,7 @@ const HeroSection = () => {
         </div>
         
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-medium tracking-tighter text-balance text-foreground">
-          Marketing, <span className="text-foreground">Tecnologia</span> e dados
+          Criamos o futuro digital da sua empresa
         </h1>
         
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto text-balance">
