@@ -1,111 +1,73 @@
 
-import React, { useState } from 'react';
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
-import { ChevronDown, Layers, Grid3x3, ListCheck, BookOpen, Star, LayoutDashboard } from "lucide-react";
+import React from 'react';
+import { Globe, Code, Smartphone, Megaphone, MapPin, BarChart3 } from "lucide-react";
 
 const Features = () => {
-  const [openFeature, setOpenFeature] = useState<number | null>(null);
-  
-  const features = [
+  const services = [
     {
-      title: "Payment Automation",
-      description: "Automate payment processing and reconciliation to reduce manual errors and improve efficiency.",
-      expandedDescription: "Set up automated payment workflows with custom approval chains. Schedule recurring payments, automate invoice processing, and create conditional rules for different transaction types. Reduce manual intervention and ensure compliance with financial regulations.",
-      icon: (
-        <Layers size={24} className="text-cosmic-accent" />
-      )
+      title: "Sites Profissionais",
+      description: "Desenvolvemos sites modernos, rápidos e responsivos. Entrega em até 7 dias com domínio e hospedagem inclusos.",
+      icon: <Globe size={32} className="text-gray-400" />
     },
     {
-      title: "Real-time Analytics",
-      description: "Monitor financial performance with real-time dashboards and comprehensive reporting.",
-      expandedDescription: "Track key financial metrics with customizable dashboards. Monitor cash flow, payment volumes, and transaction success rates in real-time. Generate detailed reports for stakeholders and identify trends before they impact your business.",
-      icon: (
-        <Grid3x3 size={24} className="text-cosmic-accent" />
-      )
+      title: "Softwares Sob Medida",
+      description: "Soluções personalizadas para gestão de clientes, vendas, relatórios e automação de processos.",
+      icon: <Code size={32} className="text-gray-400" />
     },
     {
-      title: "Risk Management",
-      description: "Advanced fraud detection and risk assessment tools to protect your business.",
-      expandedDescription: "Utilize machine learning algorithms to detect suspicious transactions and prevent fraud. Set up custom risk rules, monitor transaction patterns, and receive instant alerts for unusual activity. Protect your business with enterprise-grade security measures.",
-      icon: (
-        <LayoutDashboard size={24} className="text-cosmic-accent" />
-      )
+      title: "Aplicativos Mobile",
+      description: "Criação de apps para Android e iOS, conectando empresas e clientes com tecnologia de ponta.",
+      icon: <Smartphone size={32} className="text-gray-400" />
     },
     {
-      title: "Compliance Tools",
-      description: "Built-in compliance features to meet regulatory requirements effortlessly.",
-      expandedDescription: "Stay compliant with financial regulations across multiple jurisdictions. Automated KYC/AML checks, transaction monitoring, and regulatory reporting. Generate audit trails and maintain documentation to meet compliance standards.",
-      icon: (
-        <ListCheck size={24} className="text-cosmic-accent" />
-      )
+      title: "Marketing Completo",
+      description: "Equipe exclusiva com gestão de redes sociais, anúncios, criativos e branding estratégico.",
+      icon: <Megaphone size={32} className="text-gray-400" />
     },
     {
-      title: "Multi-currency Support",
-      description: "Process payments in multiple currencies with real-time exchange rates.",
-      expandedDescription: "Accept and process payments in over 150 currencies with competitive exchange rates. Automatic currency conversion, hedging tools, and multi-currency accounting. Expand your business globally with seamless international payment processing.",
-      icon: (
-        <Star size={24} className="text-cosmic-accent" />
-      )
+      title: "Google Meu Negócio",
+      description: "Otimização e gestão para sua empresa ser encontrada facilmente no Google Maps e gerar mais clientes.",
+      icon: <MapPin size={32} className="text-gray-400" />
     },
     {
-      title: "API Integration",
-      description: "Powerful APIs for seamless integration with your existing financial systems.",
-      expandedDescription: "Connect with your ERP, accounting software, and banking systems through our comprehensive APIs. Real-time webhooks, detailed documentation, and SDKs for popular programming languages. Build custom integrations that fit your unique business needs.",
-      icon: (
-        <BookOpen size={24} className="text-cosmic-accent" />
-      )
+      title: "CRM & Performance",
+      description: "Organize leads, acompanhe resultados e tenha relatórios inteligentes para crescer com dados reais.",
+      icon: <BarChart3 size={32} className="text-gray-400" />
     }
   ];
   
-  const toggleFeature = (index: number) => {
-    setOpenFeature(openFeature === index ? null : index);
-  };
-  
   return (
-    <section id="features" className="w-full py-12 md:py-16 px-6 md:px-12">
+    <section id="features" className="w-full py-16 md:py-20 px-6 md:px-12 bg-black">
       <div className="max-w-7xl mx-auto space-y-12">
-        <div className="text-center space-y-3 max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-medium tracking-tighter">
-            Everything your business needs
+        <div className="text-center space-y-4 max-w-4xl mx-auto">
+          <h2 className="text-3xl md:text-5xl font-medium tracking-tighter text-white">
+            Tudo o que o seu negócio precisa para crescer
           </h2>
-          <p className="text-cosmic-muted text-lg">
-            Comprehensive fintech solutions to streamline your financial operations and drive growth
+          <p className="text-gray-400 text-lg md:text-xl">
+            Sites, softwares, apps e marketing com performance no Brasil e em Portugal.
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {features.map((feature, index) => (
-            <Collapsible
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+          {services.map((service, index) => (
+            <div
               key={index}
-              open={openFeature === index}
-              onOpenChange={() => toggleFeature(index)}
-              className={`rounded-xl border ${openFeature === index ? 'border-cosmic-light/40' : 'border-cosmic-light/20'} cosmic-gradient transition-all duration-300`}
+              className="bg-black border border-gray-800 rounded-lg p-8 hover:border-gray-700 transition-all duration-300 group"
             >
-              <CollapsibleTrigger className="w-full text-left p-6 flex flex-col">
-                <div className="flex justify-between items-start">
-                  <div className="h-16 w-16 rounded-full bg-cosmic-light/10 flex items-center justify-center mb-6">
-                    {feature.icon}
-                  </div>
-                  <ChevronDown
-                    className={`h-5 w-5 text-cosmic-muted transition-transform duration-200 ${
-                      openFeature === index ? 'rotate-180' : ''
-                    }`}
-                  />
-                </div>
-                <h3 className="text-xl font-medium tracking-tighter mb-3">{feature.title}</h3>
-                <p className="text-cosmic-muted">{feature.description}</p>
-              </CollapsibleTrigger>
-              <CollapsibleContent className="px-6 pb-6 pt-2">
-                <div className="pt-3 border-t border-cosmic-light/10">
-                  <p className="text-cosmic-muted">{feature.expandedDescription}</p>
-                  <div className="mt-4 flex justify-end">
-                    <button className="text-cosmic-accent hover:text-cosmic-accent/80 text-sm font-medium">
-                      Learn more →
-                    </button>
+              <div className="flex flex-col space-y-4">
+                <div className="flex items-center justify-start">
+                  <div className="p-3 rounded-lg bg-gray-900/50 group-hover:bg-gray-900 transition-colors duration-300">
+                    {service.icon}
                   </div>
                 </div>
-              </CollapsibleContent>
-            </Collapsible>
+                <h3 className="text-xl md:text-2xl font-semibold text-white tracking-tight">
+                  {service.title}
+                </h3>
+                <p className="text-gray-400 leading-relaxed">
+                  {service.description}
+                </p>
+              </div>
+            </div>
           ))}
         </div>
       </div>
