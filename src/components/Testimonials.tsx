@@ -4,21 +4,21 @@ import React from 'react';
 const Testimonials = () => {
   const testimonials = [
     {
-      quote: "Our payment processing efficiency increased by 40% and transaction failures dropped to near zero. The automation features are game-changing.",
-      author: "Sarah Johnson",
-      position: "CFO at TechCorp",
+      quote: "Conseguimos lançar nosso novo site em menos de 7 dias com a Stark. O processo foi rápido, simples e trouxe muito mais credibilidade para nossa empresa.",
+      author: "Mariana Lopes",
+      position: "Diretora da Farmácia Brasil",
       avatar: "bg-cosmic-light/30"
     },
     {
-      quote: "The real-time analytics and fraud detection capabilities have saved us millions. We can spot issues before they become problems.",
-      author: "Michael Chen",
-      position: "Head of Risk at FinanceFlow",
+      quote: "A Stark desenvolveu um sistema sob medida para nossa clínica. Hoje conseguimos gerenciar pacientes e relatórios em tempo real, o que otimizou todo nosso atendimento.",
+      author: "Dr. Ricardo Mendes",
+      position: "Clínica Sorriso+",
       avatar: "bg-cosmic-light/20"
     },
     {
-      quote: "Compliance used to be a nightmare. Now our regulatory reporting is automated and we're always audit-ready.",
-      author: "Leila Rodriguez",
-      position: "Operations Director at GlobalPay",
+      quote: "Com a equipe de marketing da Stark, nossas vendas cresceram mais de 40% em apenas 3 meses. A gestão de anúncios e o suporte diário fazem toda a diferença.",
+      author: "Joana Silva",
+      position: "CEO da FitBox Portugal",
       avatar: "bg-cosmic-light/40"
     }
   ];
@@ -31,10 +31,10 @@ const Testimonials = () => {
       <div className="max-w-7xl mx-auto space-y-16 relative z-10">
         <div className="text-center space-y-4 max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-medium tracking-tighter text-foreground">
-            Trusted by finance teams worldwide
+            Confiança que nossos clientes depositam na Stark
           </h2>
           <p className="text-muted-foreground text-lg">
-            See how our platform transforms financial operations for businesses
+            Veja como transformamos negócios com nossos sites, softwares e marketing
           </p>
         </div>
         
