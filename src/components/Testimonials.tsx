@@ -7,19 +7,22 @@ const Testimonials = () => {
       quote: "Conseguimos lançar nosso novo site em menos de 7 dias com a Stark. O processo foi rápido, simples e trouxe muito mais credibilidade para nossa empresa.",
       author: "Mariana Lopes",
       position: "Diretora da Farmácia Brasil",
-      avatar: "bg-cosmic-light/30"
+      avatar: "bg-cosmic-light/30",
+      flag: "🇧🇷"
     },
     {
       quote: "A Stark desenvolveu um sistema sob medida para nossa clínica. Hoje conseguimos gerenciar pacientes e relatórios em tempo real, o que otimizou todo nosso atendimento.",
       author: "Dr. Ricardo Mendes",
       position: "Clínica Sorriso+",
-      avatar: "bg-cosmic-light/20"
+      avatar: "bg-cosmic-light/20",
+      flag: "🇧🇷"
     },
     {
       quote: "Com a equipe de marketing da Stark, nossas vendas cresceram mais de 40% em apenas 3 meses. A gestão de anúncios e o suporte diário fazem toda a diferença.",
       author: "Joana Silva",
       position: "CEO da FitBox Portugal",
-      avatar: "bg-cosmic-light/40"
+      avatar: "bg-cosmic-light/40",
+      flag: "🇵🇹"
     }
   ];
   
@@ -51,7 +54,9 @@ const Testimonials = () => {
               </div>
               <p className="text-lg mb-8 text-foreground/90 italic">"{testimonial.quote}"</p>
               <div className="flex items-center gap-4">
-                <div className={`h-12 w-12 rounded-full ${testimonial.avatar} bg-muted`}></div>
+                <div className={`h-12 w-12 rounded-full ${testimonial.avatar} bg-muted flex items-center justify-center text-lg`}>
+                  {testimonial.flag}
+                </div>
                 <div>
                   <h4 className="font-medium text-foreground">{testimonial.author}</h4>
                   <p className="text-sm text-muted-foreground">{testimonial.position}</p>
