@@ -8,21 +8,21 @@ const Testimonials = () => {
       author: "Mariana Lopes",
       position: "Diretora da Farmácia Brasil",
       avatar: "bg-cosmic-light/30",
-      flag: "🇧🇷"
+      flag: "/lovable-uploads/c26af765-e896-4c97-9c4f-b47acbb2cfb4.png"
     },
     {
       quote: "A Stark desenvolveu um sistema sob medida para nossa clínica. Hoje conseguimos gerenciar pacientes e relatórios em tempo real, o que otimizou todo nosso atendimento.",
       author: "Dr. Ricardo Mendes",
       position: "Clínica Sorriso+",
       avatar: "bg-cosmic-light/20",
-      flag: "🇧🇷"
+      flag: "/lovable-uploads/c26af765-e896-4c97-9c4f-b47acbb2cfb4.png"
     },
     {
       quote: "Com a equipe de marketing da Stark, nossas vendas cresceram mais de 40% em apenas 3 meses. A gestão de anúncios e o suporte diário fazem toda a diferença.",
       author: "Joana Silva",
       position: "CEO da FitBox Portugal",
       avatar: "bg-cosmic-light/40",
-      flag: "🇵🇹"
+      flag: "/lovable-uploads/a88c8067-c324-4750-8f08-57b14c7f301c.png"
     }
   ];
   
@@ -54,8 +54,12 @@ const Testimonials = () => {
               </div>
               <p className="text-lg mb-8 text-foreground/90 italic">"{testimonial.quote}"</p>
               <div className="flex items-center gap-4">
-                <div className={`h-12 w-12 rounded-full ${testimonial.avatar} bg-muted flex items-center justify-center text-lg`}>
-                  {testimonial.flag}
+                <div className={`h-12 w-12 rounded-full ${testimonial.avatar} bg-muted flex items-center justify-center overflow-hidden`}>
+                  <img 
+                    src={testimonial.flag} 
+                    alt="Flag" 
+                    className="w-8 h-6 object-cover rounded"
+                  />
                 </div>
                 <div>
                   <h4 className="font-medium text-foreground">{testimonial.author}</h4>
