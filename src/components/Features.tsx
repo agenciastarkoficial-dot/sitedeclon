@@ -52,7 +52,7 @@ const Features = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className="bg-black border border-gray-800 rounded-lg p-8 hover:border-gray-700 transition-all duration-300 group"
+              className="features-gradient border border-gray-800 rounded-lg p-8 hover:border-gray-700 transition-all duration-300 group"
             >
               <div className="flex flex-col space-y-4">
                 <div className="flex items-center justify-start">
