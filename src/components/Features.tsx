@@ -37,7 +37,7 @@ const Features = () => {
   ];
   
   return (
-    <section id="features" className="w-full py-16 md:py-20 px-6 md:px-12 bg-black">
+    <section id="features" className="w-full py-16 md:py-20 px-6 md:px-12 bg-background">
       <div className="max-w-7xl mx-auto space-y-12">
         <div className="text-center space-y-4 max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-medium tracking-tighter text-white">
