@@ -4,7 +4,7 @@ import Header from '@/components/Header';
 import HeroSection from '@/components/HeroSection';
 import Features from '@/components/Features';
 import Testimonials from '@/components/Testimonials';
-import Pricing from '@/components/Pricing';
+import ClientLogos from '@/components/ClientLogos';
 import Footer from '@/components/Footer';
 
 const Index = () => {
@@ -15,7 +15,7 @@ const Index = () => {
         <HeroSection />
         <Features />
         <Testimonials />
-        <Pricing />
+        <ClientLogos />
       </main>
       <Footer />
     </div>
