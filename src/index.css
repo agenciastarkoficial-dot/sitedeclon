@@ -114,6 +114,15 @@
     filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.3));
     transition: filter 0.3s ease;
   }
+
+  .icon-gradient {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 50%, hsl(var(--muted-foreground)) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% 200%;
+    animation: gradient-shift 8s ease infinite;
+  }
   
   .collapsible-trigger:hover .icon-glow {
     filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));

@@ -7,32 +7,32 @@ const Features = () => {
     {
       title: "Sites Profissionais",
       description: "Desenvolvemos sites modernos, rápidos e responsivos. Entrega em até 7 dias com domínio e hospedagem inclusos.",
-      icon: <Globe size={32} className="text-gray-400" />
+      icon: <Globe size={32} className="icon-gradient" />
     },
     {
       title: "Softwares Sob Medida",
       description: "Soluções personalizadas para gestão de clientes, vendas, relatórios e automação de processos.",
-      icon: <Code size={32} className="text-gray-400" />
+      icon: <Code size={32} className="icon-gradient" />
     },
     {
       title: "Aplicativos Mobile",
       description: "Criação de apps para Android e iOS, conectando empresas e clientes com tecnologia de ponta.",
-      icon: <Smartphone size={32} className="text-gray-400" />
+      icon: <Smartphone size={32} className="icon-gradient" />
     },
     {
       title: "Marketing Completo",
       description: "Equipe exclusiva com gestão de redes sociais, anúncios, criativos e branding estratégico.",
-      icon: <Megaphone size={32} className="text-gray-400" />
+      icon: <Megaphone size={32} className="icon-gradient" />
     },
     {
       title: "Google Meu Negócio",
       description: "Otimização e gestão para sua empresa ser encontrada facilmente no Google Maps e gerar mais clientes.",
-      icon: <MapPin size={32} className="text-gray-400" />
+      icon: <MapPin size={32} className="icon-gradient" />
     },
     {
       title: "CRM & Performance",
       description: "Organize leads, acompanhe resultados e tenha relatórios inteligentes para crescer com dados reais.",
-      icon: <BarChart3 size={32} className="text-gray-400" />
+      icon: <BarChart3 size={32} className="icon-gradient" />
     }
   ];
   
