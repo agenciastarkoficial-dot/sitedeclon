@@ -44,46 +44,57 @@ const Footer = () => {
             {/* World Map Section */}
             <div className="mt-8 space-y-4">
               <h4 className="font-semibold text-lg text-white">Nossas bases :)</h4>
-              <div className="relative">
-                <svg viewBox="0 0 800 400" className="w-full max-w-md h-auto">
-                  {/* World map simplified paths */}
+              <div className="relative bg-gray-900 p-6 rounded-lg border border-gray-700">
+                <svg viewBox="0 0 900 450" className="w-full h-auto">
+                  {/* World map background */}
+                  <rect width="900" height="450" fill="#2a2a2a"/>
+                  
                   {/* North America */}
-                  <path d="M120 80 L200 70 L220 90 L200 120 L150 140 L120 120 Z" fill="#4a4a4a" />
-                  {/* USA highlight */}
-                  <path d="M120 100 L180 95 L200 110 L180 125 L140 130 L120 115 Z" className="fill-emerald-500" />
+                  <path d="M50,120 Q80,80 120,90 Q160,85 200,100 Q220,110 210,140 Q200,160 180,170 Q140,180 120,170 Q90,165 70,150 Q45,140 50,120 Z" fill="#4a4a4a"/>
+                  
+                  {/* United States - highlighted */}
+                  <path d="M80,130 Q120,125 160,135 Q180,140 175,155 Q170,165 150,160 Q110,165 90,155 Q75,145 80,130 Z" fill="#10b981"/>
                   
                   {/* South America */}
-                  <path d="M180 180 L220 170 L240 220 L220 280 L200 300 L180 280 L170 220 Z" fill="#4a4a4a" />
-                  {/* Brazil highlight */}
-                  <path d="M185 200 L215 195 L225 240 L210 270 L190 265 L185 230 Z" className="fill-emerald-500" />
+                  <path d="M200,200 Q220,190 240,210 Q250,240 245,280 Q240,320 230,350 Q220,370 210,350 Q200,320 195,290 Q190,250 200,200 Z" fill="#4a4a4a"/>
+                  
+                  {/* Brazil - highlighted */}
+                  <path d="M210,220 Q230,215 235,240 Q240,270 235,300 Q230,320 225,310 Q220,290 215,260 Q210,240 210,220 Z" fill="#10b981"/>
                   
                   {/* Europe */}
-                  <path d="M380 60 L420 55 L440 70 L430 90 L400 95 L380 85 Z" fill="#4a4a4a" />
-                  {/* Portugal highlight */}
-                  <path d="M375 75 L385 72 L390 85 L385 90 L375 87 Z" className="fill-emerald-500" />
+                  <path d="M420,100 Q450,95 480,105 Q500,110 495,130 Q490,145 470,140 Q440,135 420,125 Q415,115 420,100 Z" fill="#4a4a4a"/>
+                  
+                  {/* Portugal - highlighted */}
+                  <path d="M415,115 Q425,110 430,120 Q435,130 430,135 Q425,140 420,135 Q415,125 415,115 Z" fill="#10b981"/>
                   
                   {/* Africa */}
-                  <path d="M380 120 L450 110 L470 180 L450 250 L400 240 L380 200 Z" fill="#4a4a4a" />
+                  <path d="M430,150 Q470,145 500,160 Q520,180 515,220 Q510,260 495,290 Q480,310 460,300 Q440,280 435,240 Q430,200 430,150 Z" fill="#4a4a4a"/>
                   
                   {/* Asia */}
-                  <path d="M480 60 L600 50 L650 100 L640 160 L580 170 L480 140 Z" fill="#4a4a4a" />
+                  <path d="M520,90 Q580,85 640,100 Q680,110 720,130 Q740,150 735,180 Q720,200 680,190 Q640,185 600,175 Q560,165 530,155 Q515,135 520,90 Z" fill="#4a4a4a"/>
                   
                   {/* Australia */}
-                  <path d="M580 220 L640 215 L650 240 L630 250 L580 245 Z" fill="#4a4a4a" />
+                  <path d="M650,280 Q690,275 720,285 Q740,295 735,310 Q720,320 690,315 Q660,310 650,300 Q645,290 650,280 Z" fill="#4a4a4a"/>
+                  
+                  {/* Location markers */}
+                  <circle cx="140" cy="145" r="4" fill="#22c55e" className="animate-pulse"/>
+                  <circle cx="225" cy="260" r="4" fill="#22c55e" className="animate-pulse"/>
+                  <circle cx="422" cy="125" r="4" fill="#22c55e" className="animate-pulse"/>
                 </svg>
-                <div className="mt-3 flex flex-wrap gap-2 text-sm">
-                  <span className="flex items-center gap-2 text-emerald-400">
-                    <div className="w-3 h-3 bg-emerald-500 rounded-sm"></div>
-                    Brasil
-                  </span>
-                  <span className="flex items-center gap-2 text-emerald-400">
-                    <div className="w-3 h-3 bg-emerald-500 rounded-sm"></div>
-                    Estados Unidos
-                  </span>
-                  <span className="flex items-center gap-2 text-emerald-400">
-                    <div className="w-3 h-3 bg-emerald-500 rounded-sm"></div>
-                    Portugal
-                  </span>
+                
+                <div className="mt-4 grid grid-cols-1 gap-2 text-sm">
+                  <div className="flex items-center gap-3 text-emerald-400">
+                    <div className="w-3 h-3 bg-emerald-500 rounded-full animate-pulse"></div>
+                    <span className="font-medium">Brasil</span>
+                  </div>
+                  <div className="flex items-center gap-3 text-emerald-400">
+                    <div className="w-3 h-3 bg-emerald-500 rounded-full animate-pulse"></div>
+                    <span className="font-medium">Estados Unidos</span>
+                  </div>
+                  <div className="flex items-center gap-3 text-emerald-400">
+                    <div className="w-3 h-3 bg-emerald-500 rounded-full animate-pulse"></div>
+                    <span className="font-medium">Portugal</span>
+                  </div>
                 </div>
               </div>
             </div>
