@@ -107,7 +107,7 @@ const ClientLogos = () => {
   );
 };
 
-  return (
+export default ClientLogos;
     <section className="w-full py-20 px-6 md:px-12 relative overflow-hidden" style={{ backgroundColor: '#141414' }}>
       <div className="max-w-7xl mx-auto space-y-16">
         {/* Title and Subtitle */}
