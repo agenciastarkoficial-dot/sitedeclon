@@ -11,7 +11,7 @@ const ClientLogos = () => {
         <img 
           src="https://customer-assets.emergentagent.com/job_ccd25c97-f564-478c-ab36-03b137199a9a/artifacts/6v73i8i2_CAGIO%20%283%29.png" 
           alt="CAGIOTECH" 
-          className="h-12 w-auto object-contain filter brightness-0 invert"
+          className="h-20 w-auto object-contain filter brightness-0 invert"
         />
       )
     },
@@ -21,7 +21,7 @@ const ClientLogos = () => {
         <img 
           src="https://customer-assets.emergentagent.com/job_ccd25c97-f564-478c-ab36-03b137199a9a/artifacts/6z6f57gd_DP%20FISCO%20%281%29.png" 
           alt="DP FISCO" 
-          className="h-12 w-auto object-contain filter brightness-0 invert"
+          className="h-16 w-auto object-contain filter brightness-0 invert"
         />
       )
     },
@@ -31,7 +31,7 @@ const ClientLogos = () => {
         <img 
           src="https://customer-assets.emergentagent.com/job_ccd25c97-f564-478c-ab36-03b137199a9a/artifacts/1icv9rrg_ROUP%20%281%29.png" 
           alt="ROUP" 
-          className="h-12 w-auto object-contain filter brightness-0 invert"
+          className="h-16 w-auto object-contain filter brightness-0 invert"
         />
       )
     },
@@ -41,7 +41,7 @@ const ClientLogos = () => {
         <img 
           src="https://customer-assets.emergentagent.com/job_ccd25c97-f564-478c-ab36-03b137199a9a/artifacts/wdeqa8rq_FARMACIA%20%281%29.png" 
           alt="FARMÁCIA ARTESANAL" 
-          className="h-12 w-auto object-contain filter brightness-0 invert"
+          className="h-20 w-auto object-contain filter brightness-0 invert"
         />
       )
     },
@@ -51,7 +51,7 @@ const ClientLogos = () => {
         <img 
           src="https://customer-assets.emergentagent.com/job_ccd25c97-f564-478c-ab36-03b137199a9a/artifacts/eu5996d6_BASE%20%20%281%29.png" 
           alt="BASE" 
-          className="h-12 w-auto object-contain filter brightness-0 invert"
+          className="h-16 w-auto object-contain filter brightness-0 invert"
         />
       )
     }
